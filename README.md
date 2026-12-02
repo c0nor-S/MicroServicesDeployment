@@ -1,5 +1,14 @@
 # MicroServicesDeployment
 
+
+![GHCR packages](images/packages.png)
+
+
+![Running containers](images/containers.png)
+
+
+![Order to Catalog request](images/feign-request.png)
+
 **Why does the workflow run Maven before building the Docker image?**
 Docker only copies the jar into the image, it doesn't compile anything. So Maven needs to run first to make the jar.
 
