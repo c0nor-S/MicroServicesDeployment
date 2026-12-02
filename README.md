@@ -8,3 +8,5 @@ The images are already built and pushed to GHCR by GitHub Actions. The compose f
 
 **Why does Order use catalog rather than localhost?**
 In a container, localhost is the container, not Catalog. Compose lets the services find each other by name, so Order uses catalog to reach it.
+
+*Added `SPRING_H2_CONSOLE_SETTINGS_WEB_ALLOW_OTHERS: "true"` to `compose-deploy.yam` for local testing.
